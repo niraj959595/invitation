@@ -1,0 +1,186 @@
+/* बेसिक रीसेट */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    background-color: #fbf9f6; /* Missing Piece स्टाइल ऑफ-व्हाइट बैकग्राउंड */
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    color: #2c2a29;
+    overflow-x: hidden;
+}
+
+/* फ्लोटिंग म्यूजिक बटन */
+#musicBtn {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    z-index: 1000;
+    background-color: #ffffff;
+    color: #8d7054;
+    border: 1px solid #d4c5b9;
+    padding: 12px 24px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    cursor: pointer;
+    border-radius: 50px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    transition: all 0.4s ease;
+}
+
+#musicBtn.playing {
+    background-color: #8d7054;
+    color: white;
+}
+
+/* सेक्शन्स की सेटिंग */
+section {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 20px;
+    position: relative;
+}
+
+/* कवर सेक्शन */
+.cover-section {
+    background-color: #f5f0e6; /* हल्का वार्म टोन */
+}
+
+.logo-text {
+    font-size: 12px;
+    letter-spacing: 5px;
+    color: #8d7054;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-family: 'Cinzel', serif;
+    font-size: 3.5rem;
+    font-weight: 400;
+    letter-spacing: 4px;
+    color: #2c2a29;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.date-line {
+    font-size: 14px;
+    letter-spacing: 4px;
+    color: #615e5c;
+}
+
+.scroll-arrow {
+    position: absolute;
+    bottom: 40px;
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: #8d7054;
+    animation: fadeBounce 2s infinite;
+}
+
+/* लग्जरी फ्रेम (सेक्शन 2 और 4 के लिए) */
+.luxury-frame {
+    border: 1px solid #d4c5b9;
+    padding: 60px 40px;
+    max-width: 600px;
+    background-color: #ffffff;
+}
+
+h2 {
+    font-family: 'Cinzel', serif;
+    font-size: 1.8rem;
+    letter-spacing: 4px;
+    color: #8d7054;
+    margin-bottom: 15px;
+}
+
+.divider {
+    color: #d4c5b9;
+    margin-bottom: 25px;
+}
+
+.hindi-text {
+    font-size: 1.1rem;
+    line-height: 2;
+    color: #4a4744;
+}
+
+/* इवेंट्स सेक्शन */
+.events-section {
+    background-color: #fcfbfa;
+}
+
+.event-cards-container {
+    display: flex;
+    gap: 30px;
+    margin-top: 40px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.event-card {
+    background: #ffffff;
+    border: 1px solid #eadecf;
+    padding: 40px;
+    width: 280px;
+}
+
+.event-card h3 {
+    font-family: 'Cinzel', serif;
+    font-size: 1.3rem;
+    color: #2c2a29;
+    margin-bottom: 15px;
+}
+
+.event-card .time {
+    font-size: 14px;
+    color: #8d7054;
+    margin-bottom: 10px;
+}
+
+.event-card .venue {
+    font-size: 13px;
+    color: #7c7874;
+}
+
+/* मैप बटन */
+.maps-link-btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 14px 28px;
+    background-color: #8d7054;
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+    letter-spacing: 2px;
+    transition: background 0.3s;
+}
+
+.maps-link-btn:hover {
+    background-color: #6e543c;
+}
+
+/* ऐनिमेशन की-फ्रेम्स */
+@keyframes fadeBounce {
+    0%, 100% { opacity: 0.3; transform: translateY(0); }
+    50% { opacity: 1; transform: translateY(10px); }
+}
+
+/* मोबाइल के लिए सेटिंग */
+@media (max-width: 768px) {
+    h1 { font-size: 2.2rem; }
+    h2 { font-size: 1.4rem; }
+    .luxury-frame { padding: 40px 20px; }
+}

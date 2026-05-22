@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Wedding Invitation</title>
+    <!-- लग्जरी और प्रीमियम फॉन्ट्स -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;700&family=Montserrat:wght@300;400;500&display=swap">
+    <!-- ऐनिमेशन लाइब्रेरी -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- बैकग्राउंड म्यूजिक ट्रैक (यहाँ अपने गाने का लिंक डालें या फाइल का नाम) -->
+    <audio id="bgMusic" loop>
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mp3">
+    </audio>
+
+    <!-- फ्लोटिंग म्यूजिक बटन -->
+    <button id="musicBtn" onclick="toggleMusic()">🎵 Play Music</button>
+
+    <!-- सेक्शन 1: मुख्य कवर (Missing Piece Style) -->
+    <section class="cover-section">
+        <div class="logo-text" data-aos="fade-down">THE WEDDING OF</div>
+        <h1 data-aos="zoom-in" data-aos-delay="300">RAHUL & ANJALI</h1>
+        <p class="date-line" data-aos="fade-up" data-aos-delay="600">25 NOVEMBER 2026 • NEW DELHI</p>
+        <div class="scroll-arrow">↓ SCROLL TO ENTER</div>
+    </section>
+
+    <!-- सेक्शन 2: आमंत्रण संदेश -->
+    <section class="story-section">
+        <div class="luxury-frame" data-aos="fade-up">
+            <h2>श्रीमन्महोत्सव</h2>
+            <div class="divider">~ ✨ ~</div>
+            <p class="hindi-text">
+                मंगलिक बेला में आपका आत्मीय स्वागत है। हमारे परिणय उत्सव के इस पावन अवसर पर अपनी गरिमामयी उपस्थिति से हमें अनुग्रहित करें।
+            </p>
+        </div>
+    </section>
+
+    <!-- सेक्शन 3: कार्यक्रम का विवरण -->
+    <section class="events-section">
+        <h2 data-aos="fade-down">THE CELEBRATIONS</h2>
+        <div class="event-cards-container">
+            <div class="event-card" data-aos="fade-right">
+                <h3>संगीत समारोह</h3>
+                <p class="time">शाम 06:00 बजे से</p>
+                <p class="venue">होटल रॉयल पैलेस, हॉल ए</p>
+            </div>
+            <div class="event-card" data-aos="fade-left">
+                <h3>पाणिग्रहण संस्कार</h3>
+                <p class="time">रात्रि 09:00 बजे से</p>
+                <p class="venue">मुख्य विवाह मंडप</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- सेक्शन 4: RSVP और मैप -->
+    <section class="rsvp-section">
+        <div class="luxury-frame" data-aos="zoom-in">
+            <h2>JOIN US</h2>
+            <p>हम आपका इंतज़ार करेंगे!</p>
+            <!-- गूगल मैप का लिंक यहाँ डालें -->
+            <a href="https://maps.google.com" target="_blank" class="maps-link-btn">📍 VIEW ON GOOGLE MAPS</a>
+        </div>
+    </section>
+
+    <!-- ऐनिमेशन स्क्रिप्ट -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 1500, once: false });
+
+        // म्यूजिक ऑन/ऑफ करने का फंक्शन
+        var music = document.getElementById("bgMusic");
+        var btn = document.getElementById("musicBtn");
+
+        function toggleMusic() {
+            if (music.paused) {
+                music.play();
+                btn.innerHTML = "⏸ Pause Music";
+                btn.classList.add("playing");
+            } else {
+                music.pause();
+                btn.innerHTML = "🎵 Play Music";
+                btn.classList.remove("playing");
+            }
+        }
+    </script>
+</body>
+</html>
